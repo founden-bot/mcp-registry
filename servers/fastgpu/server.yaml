@@ -1,0 +1,17 @@
+name: fastgpu
+type: remote
+meta:
+  category: ai
+  tags:
+    - ai
+    - gpu
+    - cloud-gpu
+    - machine-learning
+    - remote
+about:
+  title: FastGPU
+  description: Compare live cloud GPU rental prices across 45+ clouds, size LLM VRAM requirements, and estimate fine-tuning costs.
+  icon: https://fastgpu.co/brand/icon.svg
+remote:
+  transport_type: streamable-http
+  url: https://fastgpu.co/api/mcp
