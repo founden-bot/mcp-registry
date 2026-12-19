@@ -1,0 +1,20 @@
+name: hairlosscompare
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: data-analytics
+  tags:
+    - healthcare
+    - prices
+    - hair-loss
+    - telehealth
+    - open-data
+    - remote
+about:
+  title: HairLossCompare
+  description: Verified US & UK self-pay hair-loss telehealth clinic prices, 12-month refill costs, FDA 510(k) laser caps, blood panels, and 2027 HSA/FSA policies (11 read-only tools, no auth).
+  icon: https://hairlosscompare.com/favicon.ico
+remote:
+  transport_type: streamable-http
+  url: https://hairlosscompare.com/api/mcp
