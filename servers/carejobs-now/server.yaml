@@ -1,0 +1,18 @@
+name: carejobs-now
+type: remote
+meta:
+  category: search
+  tags:
+    - search
+    - healthcare
+    - nursing
+    - jobs
+    - salary
+    - remote
+about:
+  title: CareJobs.Now Healthcare Jobs
+  description: Live US healthcare job search, posted hourly pay vs BLS OEWS wages, FY2027 GSA travel nurse stipends, NLC compact pay, and DOL visa sponsorship records across 649,000+ openings.
+  icon: https://carejobs.now/brand/icon-512.png
+remote:
+  transport_type: streamable-http
+  url: https://carejobs.now/api/mcp
