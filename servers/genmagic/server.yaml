@@ -1,0 +1,24 @@
+name: genmagic
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: ai
+  tags:
+    - ai
+    - video
+    - image
+    - audio
+    - music
+    - remote
+about:
+  title: GenMagic
+  description: Generate AI video (Veo 3.1, Seedance 2.5, Wan 3.0), images (Nano Banana 3, FLUX 3, Recraft SVG), music (Google Lyria 4), speech, and text from one prepaid balance
+  icon: https://genmagic.co/brand/icon.svg
+remote:
+  transport_type: streamable-http
+  url: https://genmagic.co/api/mcp/connect
+oauth:
+  - provider: genmagic
+    secret: genmagic.personal_access_token
+    env: GENMAGIC_PERSONAL_ACCESS_TOKEN
