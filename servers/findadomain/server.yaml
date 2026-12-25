@@ -1,0 +1,19 @@
+name: findadomain
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: search
+  tags:
+    - domains
+    - dns
+    - trademark
+    - search
+    - remote
+about:
+  title: Findadomain.name
+  description: Live domain availability, registrar first-year and renewal price comparison, and US federal trademark conflict checks.
+  icon: https://findadomain.name/brand/icon-512.png
+remote:
+  transport_type: streamable-http
+  url: https://findadomain.name/api/mcp
