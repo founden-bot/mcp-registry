@@ -1,0 +1,17 @@
+name: labweave
+type: remote
+meta:
+  category: search
+  tags:
+    - science
+    - biotechnology
+    - laboratory-pricing
+    - search
+    - remote
+about:
+  title: Labweave
+  description: Compare published prices, turnaround times, and capabilities across US and European research core facilities and commercial CRO labs.
+  icon: https://labweave.co/apple-icon
+remote:
+  transport_type: streamable-http
+  url: https://labweave.co/api/mcp
