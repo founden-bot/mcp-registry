@@ -1,0 +1,17 @@
+name: labweave-company-research
+type: remote
+meta:
+  category: finance
+  tags:
+    - finance
+    - equities
+    - science
+    - research-data
+    - remote
+about:
+  title: Labweave Company Research
+  description: Query scientific paper output across 1,364 listed companies, 20 research themes, and US federal lab instrument spending by listed maker.
+  icon: https://labweave.co/apple-icon
+remote:
+  transport_type: streamable-http
+  url: https://labweave.co/api/mcp/companies
