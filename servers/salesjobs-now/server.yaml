@@ -1,0 +1,16 @@
+name: salesjobs-now
+type: remote
+meta:
+  category: search
+  tags:
+    - search
+    - jobs
+    - sales
+    - remote
+about:
+  title: SalesJobs.Now
+  description: Search 170,000+ live employer-sourced sales jobs (SDR, AE, Sales Engineer, Account Manager, Sales Leadership) with posted pay/OTE and 2027 sales compensation benchmarks.
+  icon: https://salesjobs.now/apple-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://salesjobs.now/api/mcp
