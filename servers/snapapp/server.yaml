@@ -1,0 +1,17 @@
+name: snapapp
+type: remote
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - screenshots
+    - app-store
+    - documentation
+    - remote
+about:
+  title: SnapApp
+  description: Mac and Windows screenshot workflows, App Store screenshot specifications, Annotate SDK integration guides, and team license savings calculations.
+  icon: https://snapapp.im/favicon.ico
+remote:
+  transport_type: streamable-http
+  url: https://snapapp.im/api/mcp
