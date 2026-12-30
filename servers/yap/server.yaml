@@ -1,0 +1,23 @@
+name: yap
+image: mcp/yap
+type: server
+meta:
+  category: ai
+  tags:
+    - speech-to-text
+    - transcription
+    - audio
+    - offline
+    - dictation
+    - parakeet
+about:
+  title: Yap Offline Dictation and Transcription
+  description: Private on-device speech-to-text for audio and video files (25 European languages via NVIDIA Parakeet TDT v3), local Yap dictation history search, and local Custom Words management with zero audio uploads or API keys.
+  icon: https://yapapp.cc/favicon.ico
+source:
+  project: https://github.com/founden-bot/yap-mcp
+  branch: main
+  commit: 75733859a576ee7b4f46aff0f354a73631246de6
+run:
+  volumes:
+    - yap-cache:/cache
