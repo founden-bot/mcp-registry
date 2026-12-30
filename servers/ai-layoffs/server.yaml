@@ -1,0 +1,18 @@
+name: ai-layoffs
+type: remote
+meta:
+  category: search
+  tags:
+    - layoffs
+    - warn-notices
+    - labor-market
+    - finance
+    - recruiting
+    - remote
+about:
+  title: AI Layoffs
+  description: Live US WARN Act layoff and plant-closure notices across 43 states and DC plus the verified AI Layoffs Register, with company lookups, job titles, 401(k) plans, and SEC Form 8-K filings.
+  icon: https://ailayoffs.org/apple-touch-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://ailayoffs.org/mcp
